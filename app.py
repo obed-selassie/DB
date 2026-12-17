@@ -5,7 +5,7 @@ import streamlit as st
 
 from features import engineer  # same feature code the notebook used
 
-st.set_page_config(page_title="Diabetes Screening", layout="wide")
+st.set_page_config(page_title="SugarWise", layout="wide")
 
 
 @st.cache_resource
@@ -18,7 +18,7 @@ model, limit, averages, features = saved["model"], saved["threshold"], saved["av
 st.session_state.setdefault("last_input", None)
 
 st.sidebar.title("🩺 Diabetes Screening")
-st.sidebar.info("This app uses a machine learning model trained on the 2016 South African Demographic and Health Survey to estimate diabetes risk. It is for screening purposes only, not diagnosis.")
+st.sidebar.info("This app uses a machine learning model. It is for screening purposes only, not diagnosis.")
 page = st.sidebar.radio("Navigate", ["Dashboard", "Predict", "About"])
 
 if page == "Dashboard":
