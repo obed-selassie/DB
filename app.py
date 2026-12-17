@@ -17,7 +17,7 @@ saved = load_bundle()
 model, limit, averages, features = saved["model"], saved["threshold"], saved["averages"], saved["features"]
 st.session_state.setdefault("last_input", None)
 
-st.sidebar.title("🩺 Diabetes Screening")
+st.sidebar.title("🩺 SugarWise")
 st.sidebar.info("This app uses a machine learning model. It is for screening purposes only, not diagnosis.")
 page = st.sidebar.radio("Navigate", ["Dashboard", "Predict", "About"])
 
